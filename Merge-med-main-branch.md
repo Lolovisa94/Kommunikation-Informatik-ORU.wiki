@@ -9,11 +9,11 @@ Guide:
 6. Välj din gren i fältet Revision, t.ex. origin/SearchBlogPost (välj alltid den branch som är från origin).
 7. Välj Fast-forward if possible och tryck på Merge.
 
-Om inga konflikter
+    Om inga konflikter:
 8.a Bygg och testkör applikationen för att säkerställa att den fungerar.
 8.b Push till origin/main.
 
-Om konflikter
+    Om konflikter:
 9.a Välj resolve för att lösa dessa.
 9.b Bygg och testkör applikationen för att säkerställa att den fungerar.
 9.c Gör en commit (beskriv gärna i kommentaren att det funnits konflikter) och Push till origin/main.
