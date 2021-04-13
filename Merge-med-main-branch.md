@@ -1,4 +1,4 @@
-När du är klar med din user story ska den gren du arbetat med mergeas med main branch.
+När du är klar med din user story ska den branch du arbetat med mergeas med main branch.
 
 Guide:
 1. Gör en commit och pusha mot din egna branch.
